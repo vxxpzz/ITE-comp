@@ -7,7 +7,7 @@
 <img src="imgs/visit-eigenfunction-1.611124834411478.vtu0000.png" alt="An interior transmission eigenfunction" width="300">
 </p>
 
-Here you find some Python code for computing so called Interior Transmission Eigenvalues (ITEs)
+Here you can find some Python code for computing so called Interior Transmission Eigenvalues (ITEs)
 and eigenfunctions. The code uses the finite element library [NGSolve](https://ngsolve.org/) and the 
 eigensolvers from the [slepc4py](https://slepc.upv.es/release/slepc4py/index.html) library. 
 The output is in the form of VTK files, that can be viewed e.g. using [Visit](https://visit-dav.github.io/visit-website/index.html). 
