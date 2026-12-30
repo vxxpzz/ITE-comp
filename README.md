@@ -19,7 +19,7 @@ The problem is simple to state, and it consists of finding $v,w \in L^2(D)$
 and a wavenumber $k \in \mathbf C$, that solves the problem 
 
 <p align="center">
-<img src="imgs/ite-corner-localization.png" alt="" width="300">
+<img src="imgs/ite-corner-localization.png" alt="" width="350">
 </p>
 
 where $D \subset \mathbf R^n$ is a bounded Lipschitz domain, $n \in L^\infty(D)$ is the refractive index,
